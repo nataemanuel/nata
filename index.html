@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natã Emanuel - IIW24</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;900&display=swap" rel="stylesheet">
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(-45deg, #ff0080, #7928ca, #2af598, #009efd);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    color:white;
+    overflow-x:hidden;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    animation: fadeIn 2s ease-in-out;
+}
+
+header h1{
+    font-size:4rem;
+    font-weight:900;
+    animation: bounce 2s infinite;
+}
+
+header p{
+    font-size:1.5rem;
+    margin-top:20px;
+}
+
+@keyframes bounce{
+    0%, 100%{ transform: translateY(0);}
+    50%{ transform: translateY(-20px);}
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:250px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    transition:0.5s;
+    animation: float 4s ease-in-out infinite;
+}
+
+.card:hover{
+    transform: scale(1.1) rotate(3deg);
+    background:rgba(255,255,255,0.2);
+}
+
+@keyframes float{
+    0%,100%{ transform: translateY(0);}
+    50%{ transform: translateY(-15px);}
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    background:rgba(0,0,0,0.3);
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#7928ca;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2af598;
+    color:white;
+    transform: scale(1.1);
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🔥 Natã Emanuel 🔥</h1>
+    <p>O destaque absoluto de IIW24 🚀</p>
+    <button onclick="mostrarMensagem()">Clique para exaltar!</button>
+</header>
+
+<section>
+    <h2>✨ Por que Natã Emanuel é incrível?</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>💡 Inteligência</h3>
+            <p>Natã se destaca com sua mente brilhante e criativa.</p>
+        </div>
+        <div class="card">
+            <h3>🚀 Determinação</h3>
+            <p>Em IIW24, mostrou dedicação e força de vontade.</p>
+        </div>
+        <div class="card">
+            <h3>🔥 Carisma</h3>
+            <p>Uma presença marcante que inspira todos ao redor.</p>
+        </div>
+        <div class="card">
+            <h3>🏆 Excelência</h3>
+            <p>Seu desempenho é simplesmente extraordinário!</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>🌈 IIW24 jamais será o mesmo!</h2>
+    <p>Com talento, energia e brilho próprio, Natã Emanuel marcou sua presença e fez história!</p>
+</section>
+
+<footer>
+    <p>©Natã Emanuel de IIW24 👑</p>
+</footer>
+
+<script>
+function mostrarMensagem(){
+    alert("Natã Emanuel é simplesmente lendário em IIW24! 👑🔥");
+}
+</script>
+
+</body>
+</html>
